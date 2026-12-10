@@ -10,7 +10,8 @@
 - **Smart Playback:** Mix mode, folder & tag browsing, instant search, Android Auto support, and 15 languages.
 
 ## Download
-- [Get SynthDeck on Google Play](https://play.google.com/store/apps/details?id=com.icebergn.synthdeck)
+- **Android:** [Get SynthDeck on Google Play](https://play.google.com/store/apps/details?id=com.icebergn.synthdeck)
+- **Windows:** [Get SynthDeck on Microsoft Store](https://apps.microsoft.com/detail/9p6qnzc0g3fs?hl=en-US&gl=US)
 
 ## Contact & Support
 For feedback, bug reports, or inquiries:
